@@ -4,6 +4,9 @@ Estes documentos ou imagens mudaram depois da última leitura. Peça ao Claude: 
 
 - `CLAUDE.md`
 - `README.md`
+- `audio/voz-referencia/sagar_amostra_1.wav`
+- `audio/voz-referencia/sagar_amostra_2.wav`
+- `audio/voz-referencia/sagar_referencia_completa.wav`
 - `jogo/LEIA-ME.md`
 - `jogo/arte/fontes/LEIA-ME.txt`
 - `jogo/arte/gerado/LEIA-ME.md`
